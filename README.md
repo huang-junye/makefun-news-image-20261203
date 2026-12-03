@@ -1,8 +1,14 @@
-# The World Today — Thursday, 3 December 2026
+# makefun-news-image-20261203
 
-A one-image newspaper front page summing up the world news of Thursday,
-3 December 2026, built for the make.fun bounty
-"Sum up 3 December's world news in one image" (`news-image-20261203`).
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/huang-junye/makefun-news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/huang-junye/makefun-news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
+"The World Today" — a one-image newspaper front page summing up the world
+news of Thursday, 3 December 2026: Russian strikes kill at least 24 across
+Ukraine as NATO debates shooting down Russian missiles, Warren Buffett dies
+at 96, the US Senate backs release of more Epstein files, and more, across
+World, Politics & Justice, Business, Culture and Markets.
 
 ![Front page for 3 December 2026](entry.png)
 
@@ -37,7 +43,7 @@ the renderer produces byte-identical output.
 `main.ts` is the entry program the grader runs: it copies `entry.png`
 to `/output/entry.png` and verifies the size limits.
 
-Run it locally:
+## Run it
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
@@ -46,3 +52,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards
