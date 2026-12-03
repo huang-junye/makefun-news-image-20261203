@@ -15,7 +15,21 @@ const source = new URL("./entry.png", import.meta.url);
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const target = join(outDir, "entry.png");
 
-copyFileSync(source, target);
+try {
+  copyFileSync(source, target);
+} catch (err) {
+  console.error(`main.ts: could not copy entry.png to ${target}: ${String(err)}`);
+  process.exit(1);
+}
+
+// Read the copy back and prove it is byte-identical to the repository file,
+// so a truncated write can never pass silently.
+const written = readFileSync(target);
+const original = readFileSync(source);
+if (!written.equals(original)) {
+  console.error("main.ts: output entry.png differs from the repository entry.png");
+  process.exit(1);
+}
 
 const MAX_BYTES = 1048576;
 const MAX_DIM = 1024;
